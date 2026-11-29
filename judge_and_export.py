@@ -5,7 +5,7 @@ import requests
 
 # ========== 配置区 ==========
 API_URL = "https://api.deepseek.com/v1/chat/completions"
-API_KEY = "sk-3058833f2c3b4322ab1a59feb3c542dc"
+API_KEY = "sk"
 TRACE_FILE = "./mcp_traces.jsonl"
 BASE_OUTPUT = "./outputs"
 MODEL_NAME = "deepseek-flash"
