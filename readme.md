@@ -52,3 +52,8 @@ git remote add origin https://github.com/zenglingni/evalscope.git
 
 # 第一次推送
 git push -u origin main
+
+git rm README.md
+git restore readme.md
+git commit -m "chore: 删除 GitHub 上的大写 README.md 文件"
+git push origin main
